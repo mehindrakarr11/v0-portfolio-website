@@ -7,7 +7,7 @@ const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 const jetbrainsMono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-jetbrains" });
 
 export const metadata: Metadata = {
-  title: 'Alex Chen | Full Stack Developer',
+  title: 'Rohan Mehindrakar | Full Stack Developer',
   description: 'Full stack developer crafting accessible, pixel-perfect digital experiences for the web.',
   generator: 'v0.app',
   icons: {

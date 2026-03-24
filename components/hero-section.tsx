@@ -48,7 +48,7 @@ export function HeroSection() {
             Full Stack Developer
           </p>
           <h1 className="mb-6 text-5xl font-bold tracking-tight text-foreground sm:text-7xl md:text-8xl">
-            <span className="text-balance">Alex Chen</span>
+            <span className="text-balance">Rohan Mehindrakar</span>
           </h1>
           <p className="mx-auto max-w-2xl text-lg leading-relaxed text-muted-foreground sm:text-xl">
             I build accessible, pixel-perfect digital experiences for the web.
